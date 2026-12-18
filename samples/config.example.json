@@ -1,0 +1,11 @@
+{
+  "url": "https://staging.example.com/api/login",
+  "allowed_hosts": ["staging.example.com"],
+  "method": "POST",
+  "content_type": "json",
+  "username_field": "username",
+  "password_field": "password",
+  "username": "my-own-test-account@example.com",
+  "failing_value": "a-deliberately-wrong-password-I-chose",
+  "attempts": 8
+}
