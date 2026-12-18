@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "auththrottle-check"
+version = "0.1.0"
+description = "Checks whether a login/password-reset endpoint enforces rate limiting (OWASP A07)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Chintan Pedhadiya" }]
+[project.scripts]
+auththrottle-check = "auththrottle_check.cli:main"
+[tool.setuptools]
+packages = ["auththrottle_check"]
